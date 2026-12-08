@@ -1,4 +1,4 @@
-# webframe
+﻿# webframe
 
 **English** | [简体中文](README.zh-CN.md)
 
@@ -26,7 +26,7 @@ No Composer. No build step. Drop it on any PHP host and it runs.
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/webframe.git
+git clone https://github.com/8ttg7ywghs-lgtm/webframe.git
 cd webframe
 php install.php          # creates tables (SQLite by default)
 php -S 127.0.0.1:8000    # or point Apache/Nginx at this directory

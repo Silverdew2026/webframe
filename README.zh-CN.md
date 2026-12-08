@@ -1,4 +1,4 @@
-# webframe
+﻿# webframe
 
 [English](README.md) | **简体中文**
 
@@ -26,7 +26,7 @@
 ## 快速上手
 
 ```bash
-git clone https://github.com/<you>/webframe.git
+git clone https://github.com/8ttg7ywghs-lgtm/webframe.git
 cd webframe
 php install.php          # 建表（默认 SQLite）
 php -S 127.0.0.1:8000    # 或把 Apache/Nginx 站点根指向本目录
